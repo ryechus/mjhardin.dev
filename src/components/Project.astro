@@ -7,9 +7,10 @@ interface Props {
     title: string;
     description: string;
     links?: Link[];
+    languages?: string[];
 }
 
-const { title, description, links } = Astro.props;
+const { title, description, links, languages } = Astro.props;
 ---
 
 <div class="project">
@@ -25,19 +26,22 @@ const { title, description, links } = Astro.props;
                 ))
         }
     </p>
+    <p class="mt-4 space-x-2 lowercase italicized text-xs">
+        {languages && languages.map((data) => <span>{data}</span>)}
+    </p>
 </div>
 
 <script>
     import { track } from "astrojs-mixpanel/client";
 
-    const elements = document.querySelectorAll('[data-clickout]');
+    const elements = document.querySelectorAll("[data-clickout]");
 
     elements.forEach((element) => {
-        element.addEventListener('click', () => {
+        element.addEventListener("click", () => {
             track("Link Followed", {
                 href: element.getAttribute("href"),
                 text: element.innerHTML,
-            })
+            });
         });
     });
 </script>
