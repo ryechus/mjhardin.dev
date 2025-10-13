@@ -16,10 +16,10 @@ export default defineConfig({
         track_pageview: false,
         persistence: "localStorage",
         batch_requests: true,
-        debug: true,
+        debug: process.env.NODE_ENV === "development",
       },
       autoTrack: true, // Enable automatic page view tracking
     }),
   ],
-  
+
 });
