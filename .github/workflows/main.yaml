@@ -38,7 +38,7 @@ jobs:
         with:
             path: .
             package-manager: bun@latest
-            build-cmd: bun run build
+            build-cmd: NODE_ENV=production bun run build
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v1.7.0
         with:
