@@ -26,32 +26,40 @@ const briefBio =
 			</div>
 			<div class="content mt-5">
 				<div class="bio space-y-5">
+					<p>Hi, I'm MJ!</p>
 					<p>
-						Hi, I'm MJ!
-					</p>
-					<p>
-						I'm a backend and platform focused software engineer with 10+ years experience designing, building, and 
-						maintaining multi-component and distributed systems. 
+						I'm a backend and platform focused software engineer
+						with 10+ years experience designing, building, and
+						maintaining multi-component and distributed systems.
 						<!-- This includes deploying to cloud and 
 						on-premise infrastructure. I have extensive experience working with search databases and search products 
 						in general.  -->
-						I'm passionate about growing great teams, shifting left, shipping fast, and shortening feedback loops.
+						I'm passionate about growing great teams, shifting left,
+						shipping fast, and shortening feedback loops.
 					</p>
 				</div>
 				<h3 class="text-center text-lg m-5 font-bold">Projects</h3>
 				<div class="projects space-y-10">
 					{
 						projects.map((data) => (
-							<Project title={data.title} description={data.description} links={data.links}></Project>
+							<Project
+								title={data.title}
+								description={data.description}
+								links={data.links}
+							/>
 						))
 					}
 				</div>
 				<div class="flex bottom-links mt-8 justify-center space-x-3">
 					<div><a href="https://github.com/ryechus">Github</a></div>
-					<div><a href="https://www.linkedin.com/in/mjhardin/">Linkedin</a></div>
+					<div>
+						<a href="https://www.linkedin.com/in/mjhardin/"
+							>Linkedin</a
+						>
+					</div>
 				</div>
 				<div class="pb-15 mt-10 flex justify-center">
-					<Copyright></Copyright>
+					<Copyright />
 				</div>
 			</div>
 		</div>
