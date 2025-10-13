@@ -15,7 +15,23 @@ export const projects = [
 				href: "https://github.com/ryechus/scavenger",
 				text: "source code"
 			}
+		],
+		languages: [
+			"Python/Django"
 		]
+	},
+	{
+		title: "Feature Flag Service",
+		description: `Feature flag service. Includes percentage and rule-based rollouts.`,
+		links: [
+			{
+				href: "https://github.com/ryechus/gof-server",
+				text: "source code",
+			}
+		],
+		languages: [
+			"Go",
+		],
 	},
 	{
 		title: "image resizer",
@@ -29,6 +45,9 @@ export const projects = [
 				href: "https://github.com/ryechus/scavenger-services/tree/main/image-service-0.1/src/image_service",
 				text: "source code"
 			}
+		],
+		languages: [
+			"Python",
 		],
 	},
 	{
@@ -44,7 +63,10 @@ export const projects = [
 				href: "https://github.com/ryechus/fortune-cookies",
 				text: "source code"
 			}
-		]
+		],
+		languages: [
+			"Python"
+		],
 	},
 	{
 		title: "Serato crates",
@@ -58,17 +80,10 @@ export const projects = [
 				href: "https://github.com/ryechus/crates",
 				text: "source code",
 			}
-		]
-	},
-	{
-		title: "Feature Flag Service",
-		description: `Feature flag service written in Go. Includes percentage and rule-based rollouts.`,
-		links: [
-			{
-				href: "https://github.com/ryechus/gof-server",
-				text: "source code",
-			}
-		]
+		],
+		languages: [
+			"Python",
+		],
 	},
 	{
 		title: "Wavcrate",
@@ -79,6 +94,12 @@ export const projects = [
 				href: "https://github.com/ryechus/wavcrate",
 				text: "source code"
 			}
+		],
+		languages: [
+			"Python",
+			"Node.js",
+			"Backbone.js",
+			"PHP"
 		]
 	}
 ]
