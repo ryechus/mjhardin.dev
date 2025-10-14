@@ -88,7 +88,7 @@ export const projects = [
 	{
 		title: "Wavcrate",
 		description: `One of my earliest projects that is also a full-fledged product ready for refinement.
-					  A mashup of the functionality of Soundcloud, Bandcamp, and Tumblr, Wavcrate enables music creators to own the presentation of their content on the web. A user uploads their music and then constructs an album premier page using a built-in WYSIWYG. Think Squarespace, but for music creators. Additionally, pages can be templatized opening up a marketplace for web designers to distribute their designs. Modern web publishing tools are at your fingertips.`,
+					  A mashup of the functionality of Soundcloud, Bandcamp, and Tumblr. Wavcrate enables music creators to own the presentation of their content on the web. Think Squarespace, but for music creators.`,
 		links: [
 			{
 				href: "https://github.com/ryechus/wavcrate",
